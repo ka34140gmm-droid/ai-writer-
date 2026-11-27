@@ -1,0 +1,6 @@
+{
+  "name": "AI Writer",
+  "description": "An effortless AI email writer that drafts complete emails from simple selections, lets you easily correct any mistakes before sending, and saves your previous messages.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
